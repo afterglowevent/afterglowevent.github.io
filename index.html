@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Afterglow Events: DJ and Emcee Service, Original EDM and Psytrance</title>
+    <meta name="description" content="Afterglow Events: a DJ and emcee service from Granby, Massachusetts, for weddings, parties, receptions, dances and festivals, and the publisher of Adam Sweet's original EDM and psytrance under the Cybernetic Fusion and Verve brands." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <style>
+      .x-videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px 16px; }
+      .x-video { margin: 0; }
+      .x-video a { display: block; color: inherit; text-decoration: none; border-radius: var(--r-m); }
+      .x-video__frame { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-m); overflow: hidden; background: var(--fill-tertiary); }
+      .x-video__frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.34); transition: transform var(--dur-quick) var(--ease-out); }
+      .x-video a:hover .x-video__frame img { transform: scale(1.38); }
+      .x-video__play { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: var(--r-pill); background: var(--mat-regular); backdrop-filter: var(--hark-blur); -webkit-backdrop-filter: var(--hark-blur); box-shadow: var(--hark-shadow); display: grid; place-items: center; color: var(--text-primary); }
+      .x-video__play svg { width: 20px; height: 20px; margin-left: 3px; fill: currentColor; }
+      .x-video__title { font: var(--type-label); color: var(--text-primary); padding: 10px 4px 0; margin: 0; }
+      .x-video__src { display: block; font: var(--type-small); color: var(--text-secondary); padding: 2px 4px 0; }
+      .x-tile figcaption { font: var(--type-small); color: var(--text-secondary); padding: 10px 4px 0; }
+      .x-tracks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; }
+      .x-track { margin: 0; border-radius: var(--r-l); overflow: hidden; background: var(--fill-tertiary); display: flex; flex-direction: column; }
+      .x-track img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+      .x-track__body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+      .x-track h3 { font: var(--type-label); margin: 0; }
+      .x-track .links { margin-top: auto; }
+      .x-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 16px; }
+      .x-tile { margin: 0; }
+      .x-tile img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-m); background: var(--fill-tertiary); }
+      .x-cite { font: var(--type-small); color: var(--text-secondary); margin: 0; }
+      .x-gap { margin-top: 20px; }
+      .x-sub { font: var(--type-heading); color: var(--text-primary); margin: 40px 0 16px; }
+      .hero__copy .x-hero-logo { display: block; width: 160px; height: auto; aspect-ratio: 1 / 1; margin: 0 0 16px; filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.35)); }
+      .x-foot-logo { display: inline-block; width: 64px; height: 64px; vertical-align: middle; margin-right: 8px; }
+      @media (max-width: 599px) { .hero__copy .x-hero-logo { width: 110px; margin-bottom: 12px; } }
+      .x-hero .hero__img { object-position: 50% 30%; }
+      .x-hero .hero__copy { grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; align-items: center; }
+      .x-hero .hero__copy > * { grid-column: 1 / -1; }
+      .x-hero .hero__eyebrow { grid-row: 1; }
+      .x-hero .hero__copy .x-hero-logo { grid-row: 2; grid-column: 1; width: 96px; margin: 0; }
+      .x-hero .hero__copy h1 { grid-row: 2; grid-column: 2; }
+      @media (min-width: 900px) { .x-hero { min-height: clamp(620px, 76vh, 720px); } }
+      @media (max-width: 899px) {
+        .x-hero .hero__img { height: auto; aspect-ratio: 4 / 3; bottom: auto; object-position: 50% 35%; -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent); mask-image: linear-gradient(to bottom, #000 70%, transparent); }
+        .x-hero .hero__copy { padding-top: 42%; }
+        .x-hero .hero__copy .x-hero-logo { width: 72px; margin: 0; }
+      }
+      @media (max-width: 599px) { .x-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+      /* Afterglow: the hero photo is a wide 3:1 banner, so show it whole across the top of the hero and set the copy beneath it */
+      .x-hero { min-height: 0 !important; }
+      .x-hero .hero__img { height: auto !important; aspect-ratio: 3 / 1; bottom: auto !important; object-position: 50% 50% !important; -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent); mask-image: linear-gradient(to bottom, #000 72%, transparent); }
+      .x-hero .hero__copy { padding-top: calc(33.333% - 40px) !important; }
+      @media (max-width: 599px) { .x-hero .hero__copy { padding-top: calc(33.333% - 8px) !important; } }
+          .x-brand { font: var(--type-heading); color: var(--text-primary); margin: 32px 0 6px; }
+      .x-brand + .x-cite { margin-bottom: 16px; }
+      .x-embed { margin-top: 8px; }
+      .x-embed:empty { display: none; }
+    </style>
+  <link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero x-hero">
+          <!-- Replace images/afterglow-hero.jpg with a wide 3:1 photo (about 2400 x 800) -->
+          <img class="hero__img" src="images/afterglow-hero.jpg" alt="Afterglow Events" />
+          <div class="hero__copy">
+            <img class="x-hero-logo" src="images/afterglow-logo-360.png" alt="Afterglow Events logo" width="160" height="160" />
+            <p class="hero__eyebrow">DJ and emcee for your event</p>
+            <h1>Afterglow Events</h1>
+            <p class="hero__sub">A DJ who keeps the floor full and an emcee who keeps the night on track, plus original EDM and psytrance you won't hear anywhere else.</p>
+            <p class="hero__meta">A DJ and emcee service from Granby, MA, with original music by Adam Sweet under the Cybernetic Fusion and Verve brands</p>
+          </div>
+        </section>
+        <aside class="callout" aria-label="Check your date">
+          <p class="callout__head">Check your date</p>
+          <p class="callout__lead"><strong>Is your day free?</strong> Email us your date and venue.</p>
+          <a class="btn" href="mailto:afterglow@mm.st?subject=Booking%20inquiry">Email us</a>
+        </aside>
+
+        <section class="section" id="about" data-nav="About">
+          <div class="head">
+            <p class="head__eyebrow">About Afterglow Events</p>
+            <h2>We're not here to put on a show; we're here to serve the occasion.</h2>
+          </div>
+          <div class="prose">
+            <p>Afterglow Events is a DJ and emcee service from Granby, Massachusetts. On the decks, we read the room and play the music that suits it, from dinner background to a packed dance floor. On the mic, we keep the event moving: introductions, announcements, toasts, the first dance, the cake, the last song, all on time and without fuss.</p>
+            <p>Afterglow Events is also the publisher of original electronic music by Adam Sweet, released under two brands. Cybernetic Fusion carries his EDM work, and Verve carries his psytrance. Adam writes, produces and records the tracks himself.</p>
+            <p>One booking covers both roles, so you have one contact, one plan and one person responsible for the sound and the schedule of your event.</p>
+          </div>
+        </section>
+
+        <section class="section" id="day" data-nav="Your event">
+          <div class="head">
+            <p class="head__eyebrow">For your event</p>
+            <h2>Music and a voice for weddings, parties, dances and festivals.</h2>
+          </div>
+          <div class="cards">
+            <div>
+              <h3>Weddings and receptions</h3>
+              <p>Grand entrance, first dance, toasts, cake cutting and the bouquet toss, announced clearly and on cue, with music through dinner and dancing after.</p>
+            </div>
+            <div>
+              <h3>Parties and private events</h3>
+              <p>Birthdays, anniversaries, graduations, corporate parties and holiday gatherings, with a playlist shaped around your guests.</p>
+            </div>
+            <div>
+              <h3>Dances and festivals</h3>
+              <p>School and community dances, club nights and festival stages, where a steady DJ set and a clear emcee keep the crowd moving and informed.</p>
+            </div>
+          </div>
+          <p class="fineprint x-gap">Want something different on the floor? We can work original EDM and psytrance from Cybernetic Fusion and Verve into your set. Tell us what you're planning and we'll shape the music around it.</p>
+        </section>
+
+        <section class="section" id="listen" data-nav="Listen">
+          <div class="head">
+            <p class="head__eyebrow">Listen</p>
+            <h2>Original EDM and psytrance by Adam Sweet.</h2>
+          </div>
+          <h3 class="x-brand" id="cf">Cybernetic Fusion</h3>
+          <p class="x-cite">Original EDM.</p>
+          <div class="x-tracks">
+            <article class="x-track">
+              <img src="images/cf-track-1.jpg" alt="Cybernetic Fusion track 1 artwork (placeholder)" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Cybernetic Fusion track 1 (title coming soon)</h3>
+                <!-- Paste a SoundCloud / Bandcamp / YouTube embed inside this div, or leave it empty -->
+                <div class="x-embed"></div>
+                <div class="links">
+                  <a class="btn" href="#listen">Listen</a>
+                  <a class="btn" href="#listen">Buy</a>
+                </div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="images/cf-track-2.jpg" alt="Cybernetic Fusion track 2 artwork (placeholder)" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Cybernetic Fusion track 2 (title coming soon)</h3>
+                <!-- Paste a SoundCloud / Bandcamp / YouTube embed inside this div, or leave it empty -->
+                <div class="x-embed"></div>
+                <div class="links">
+                  <a class="btn" href="#listen">Listen</a>
+                  <a class="btn" href="#listen">Buy</a>
+                </div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="images/cf-track-3.jpg" alt="Cybernetic Fusion track 3 artwork (placeholder)" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Cybernetic Fusion track 3 (title coming soon)</h3>
+                <!-- Paste a SoundCloud / Bandcamp / YouTube embed inside this div, or leave it empty -->
+                <div class="x-embed"></div>
+                <div class="links">
+                  <a class="btn" href="#listen">Listen</a>
+                  <a class="btn" href="#listen">Buy</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <h3 class="x-brand" id="verve">Verve</h3>
+          <p class="x-cite">Original psytrance.</p>
+          <div class="x-tracks">
+            <article class="x-track">
+              <img src="images/verve-track-1.jpg" alt="Verve track 1 artwork (placeholder)" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Verve track 1 (title coming soon)</h3>
+                <!-- Paste a SoundCloud / Bandcamp / YouTube embed inside this div, or leave it empty -->
+                <div class="x-embed"></div>
+                <div class="links">
+                  <a class="btn" href="#listen">Listen</a>
+                  <a class="btn" href="#listen">Buy</a>
+                </div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="images/verve-track-2.jpg" alt="Verve track 2 artwork (placeholder)" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Verve track 2 (title coming soon)</h3>
+                <!-- Paste a SoundCloud / Bandcamp / YouTube embed inside this div, or leave it empty -->
+                <div class="x-embed"></div>
+                <div class="links">
+                  <a class="btn" href="#listen">Listen</a>
+                  <a class="btn" href="#listen">Buy</a>
+                </div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="images/verve-track-3.jpg" alt="Verve track 3 artwork (placeholder)" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Verve track 3 (title coming soon)</h3>
+                <!-- Paste a SoundCloud / Bandcamp / YouTube embed inside this div, or leave it empty -->
+                <div class="x-embed"></div>
+                <div class="links">
+                  <a class="btn" href="#listen">Listen</a>
+                  <a class="btn" href="#listen">Buy</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <!-- Add links to full catalogs (SoundCloud, Bandcamp, Spotify, Apple Music) here -->
+          <div class="links x-gap">
+            <a class="btn" href="#listen">All our songs</a>
+            <a class="btn" href="#listen">SoundCloud</a>
+            <a class="btn" href="#listen">Bandcamp</a>
+          </div>
+        </section>
+
+        <section class="section" id="photos" data-nav="Photos">
+          <div class="head">
+            <p class="head__eyebrow">Photos</p>
+            <h2>Behind the decks and on the mic.</h2>
+          </div>
+          <!-- Replace images/photo-1.jpg ... photo-6.jpg (portrait 4:5 works best). Add a <figcaption> for a caption. -->
+          <div class="x-gallery">
+            <figure class="x-tile"><img src="images/photo-1.jpg" alt="Afterglow Events photo 1 (placeholder)" loading="lazy" /></figure>
+            <figure class="x-tile"><img src="images/photo-2.jpg" alt="Afterglow Events photo 2 (placeholder)" loading="lazy" /></figure>
+            <figure class="x-tile"><img src="images/photo-3.jpg" alt="Afterglow Events photo 3 (placeholder)" loading="lazy" /></figure>
+            <figure class="x-tile"><img src="images/photo-4.jpg" alt="Afterglow Events photo 4 (placeholder)" loading="lazy" /></figure>
+            <figure class="x-tile"><img src="images/photo-5.jpg" alt="Afterglow Events photo 5 (placeholder)" loading="lazy" /></figure>
+            <figure class="x-tile"><img src="images/photo-6.jpg" alt="Afterglow Events photo 6 (placeholder)" loading="lazy" /></figure>
+          </div>
+        </section>
+
+        <section class="section" id="rates" data-nav="Rates">
+          <div class="head">
+            <p class="head__eyebrow">Rates and booking</p>
+            <h2>Simple pricing: $150 per performer, per hour.</h2>
+            <p class="head__sub">Choose the size of crew that suits your event. One hour minimum.</p>
+          </div>
+          <div class="pair">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Crew</th>
+                    <th scope="col">Performers</th>
+                    <th scope="col">Per hour</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Duo</th>
+                    <td>2</td>
+                    <td class="num">$300</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Trio</th>
+                    <td>3</td>
+                    <td class="num">$450</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Quartet</th>
+                    <td>4</td>
+                    <td class="num">$600</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Travel and expenses <small>Venues more than 50 miles from Granby, MA (01033)</small></th>
+                    <td class="muted">Flat fee</td>
+                    <td class="num">$200</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="breakdown">
+              <dl>
+                <div class="row"><dt>Duo, 1 hour <small>$300 + $200 travel</small></dt><dd>$500</dd></div>
+                <div class="row"><dt>Duo, 2 hours <small>$600 + $200 travel</small></dt><dd>$800</dd></div>
+                <div class="row"><dt>Duo, 3 hours <small>$900 + $200 travel</small></dt><dd>$1,100</dd></div>
+              </dl>
+              <p class="fineprint">Travel stays $200 however long we play.</p>
+            </div>
+          </div>
+
+          <h3 class="x-sub">How much notice we need</h3>
+          <div class="cards">
+            <div>
+              <h3>3 months or more</h3>
+              <p>Time for us to prepare special requests: a first dance edit, an entrance song, a custom mix or announcement script.</p>
+            </div>
+            <div>
+              <h3>2 weeks or more</h3>
+              <p>Usually possible, if you're happy choosing from our existing library and standard announcements.</p>
+            </div>
+            <div>
+              <h3>Last minute</h3>
+              <p>DJ cancelled on you? We can often still help, at a higher rate. Just email us.</p>
+            </div>
+          </div>
+
+          <h3 class="x-sub">Booking terms</h3>
+          <div class="cards">
+            <div>
+              <h3>50% deposit</h3>
+              <p>Paid when you book, to hold your date.</p>
+            </div>
+            <div>
+              <h3>Balance on arrival</h3>
+              <p>Paid when we arrive, before we start. Celebrations run long after the music ends, and nobody wants to chase the hosts mid-party.</p>
+            </div>
+            <div>
+              <h3>A meal for the performers</h3>
+              <p>A full meal, the same one your guests get, before the music starts.</p>
+            </div>
+          </div>
+
+          <div class="links x-gap">
+            <a class="btn" href="mailto:afterglow@mm.st?subject=Booking%20inquiry">Email us your date and venue</a>
+          </div>
+        </section>
+
+        <section class="section" id="contact" data-nav="Contact">
+          <div class="head">
+            <p class="head__eyebrow">Check your date</p>
+            <h2>Tell us your date, venue and what you have in mind, and we'll get back to you.</h2>
+            <p class="head__sub">Based in Granby, MA, serving Western Massachusetts and beyond.</p>
+          </div>
+          <aside class="callout" aria-label="Get in touch">
+            <p class="callout__head">Get in touch</p>
+            <p class="callout__lead">Email us at <strong>afterglow@mm.st</strong> or call <strong><a class="link" href="tel:+14132135767">413-213-5767</a></strong>.</p>
+            <a class="btn" href="mailto:afterglow@mm.st?subject=Booking%20inquiry">Email afterglow@mm.st</a>
+          </aside>
+        </section>
+      </main>
+      <footer class="foot">
+        <p class="x-foot-brand">
+          <img class="x-foot-logo" src="images/afterglow-logo-128.png" alt="" width="64" height="64" loading="lazy" />
+          Afterglow Events · Granby, MA ·
+          <a class="link" href="#cf">Cybernetic Fusion</a> ·
+          <a class="link" href="#verve">Verve</a> ·
+          <a class="link" href="mailto:afterglow@mm.st">afterglow@mm.st</a> ·
+          <a class="link" href="tel:+14132135767">413-213-5767</a>
+        </p>
+        <nav aria-label="Back to sections" data-auto></nav>
+      </footer>
+    </div>
+    <script src="hark.js"></script>
+  </body>
+</html>
