@@ -45,7 +45,7 @@
       .x-hero .hero__copy > * { grid-column: 1 / -1; }
       .x-hero .hero__eyebrow { grid-row: 1; }
       .x-hero .hero__copy .x-hero-logo { grid-row: 2; grid-column: 1; width: 96px; margin: 0; }
-      .x-hero .hero__copy h1 { grid-row: 2; grid-column: 2; }
+      .x-hero .hero__copy h1 { grid-row: 2; grid-column: 1 / -1; }
       @media (min-width: 900px) { .x-hero { min-height: clamp(620px, 76vh, 720px); } }
       @media (max-width: 899px) {
         .x-hero .hero__img { height: auto; aspect-ratio: 4 / 3; bottom: auto; object-position: 50% 35%; -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent); mask-image: linear-gradient(to bottom, #000 70%, transparent); }
@@ -55,9 +55,9 @@
       @media (max-width: 599px) { .x-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
       /* Afterglow: the hero photo is a wide 3:1 banner, so show it whole across the top of the hero and set the copy beneath it */
       .x-hero { min-height: 0 !important; }
-      .x-hero .hero__img { height: auto !important; aspect-ratio: 3 / 1; bottom: auto !important; object-position: 50% 50% !important; -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent); mask-image: linear-gradient(to bottom, #000 72%, transparent); }
-      .x-hero .hero__copy { padding-top: calc(33.333% - 40px) !important; }
-      @media (max-width: 599px) { .x-hero .hero__copy { padding-top: calc(33.333% - 8px) !important; } }
+      .x-hero .hero__img { height: auto !important; aspect-ratio: 1640 / 624; bottom: auto !important; object-position: 50% 50% !important; -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent); mask-image: linear-gradient(to bottom, #000 72%, transparent); }
+      .x-hero .hero__copy { padding-top: calc(38.05% - 40px) !important; }
+      @media (max-width: 599px) { .x-hero .hero__copy { padding-top: calc(38.05% - 8px) !important; } }
           .x-brand { font: var(--type-heading); color: var(--text-primary); margin: 32px 0 6px; }
       .x-brand + .x-cite { margin-bottom: 16px; }
       .x-embed { margin-top: 8px; }
@@ -72,10 +72,9 @@
       <header class="nav glass" data-auto></header>
       <main class="main">
         <section class="hero x-hero">
-          <!-- Replace images/afterglow-hero.jpg with a wide 3:1 photo (about 2400 x 800) -->
-          <img class="hero__img" src="images/afterglow-hero.jpg" alt="Afterglow Events" />
+          <!-- Hero: images/afterglow-hero.jpg, the 1640 x 624 Facebook cover -->
+          <img class="hero__img" src="images/afterglow-hero.jpg" alt="Afterglow Events logo over a dark stage with a purple laser and warm lights" />
           <div class="hero__copy">
-            <img class="x-hero-logo" src="images/afterglow-logo-360.png" alt="Afterglow Events logo" width="160" height="160" />
             <p class="hero__eyebrow">DJ and emcee for your event</p>
             <h1>Afterglow Events</h1>
             <p class="hero__sub">A DJ who keeps the floor full and an emcee who keeps the night on track, plus original EDM and psytrance you won't hear anywhere else.</p>
