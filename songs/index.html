@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
     />
-    <link rel="stylesheet" href="../hark.css" />
-    <link rel="stylesheet" href="../hark-hero.css" />
+    <link rel="stylesheet" href="../site.css" />
+    <link rel="stylesheet" href="../site-hero.css" />
     <style>
       .x-songs { display: grid; gap: 24px; }
       .x-song { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 20px; padding: 16px; border-radius: var(--r-l); background: var(--fill-tertiary); scroll-margin-top: 80px; }
@@ -31,7 +31,7 @@
 </head>
   <body>
     <div class="page" id="top">
-      <header class="nav glass" data-auto></header>
+      <header class="nav glass"><nav class="seg" aria-label="Site"><a href="../">Home</a><a href="../songs/">Songs</a><a href="../#albums">Albums &amp; Buy</a><a href="../blog/">Blog</a><a href="../djs/">For DJs</a><a href="../#book">Book a DJ</a></nav><button class="theme-btn" id="theme-btn" type="button" aria-label="Switch to dark theme"></button></header>
       <main class="main">
         <section class="section">
           <div class="head">
@@ -41,7 +41,7 @@
             <a class="link x-back" href="../">← Back to Afterglow Events</a>
           </div>
         </section>
-        <section class="section" id="all-songs" data-nav="Afterglow Events Songs">
+        <section class="section" id="all-songs">
           <div class="head">
             <p class="head__eyebrow">Listen</p>
             <h2>Afterglow Events Songs</h2>
@@ -1674,12 +1674,9 @@
       </main>
       <footer class="foot">
         <p>Afterglow Events · Granby, MA · <a class="link" href="../">Home</a> · <a class="link" href="https://sweetmusicstudio.com" target="_blank" rel="noopener">Sweet Music Studio</a> · <a class="link" href="https://mandoworks.com/forum" target="_blank" rel="noopener">Forum</a> · <a class="link" href="https://bsky.app/profile/afterglowevents.bsky.social" target="_blank" rel="noopener">Bluesky</a> · <a class="link" href="https://mastodon.social/@afterglowevents" target="_blank" rel="me noopener">Mastodon</a></p>
-        <nav aria-label="Back to sections" data-auto></nav>
+        <nav aria-label="Site"><a href="#top">Top</a><a href="../">Home</a><a href="../#albums">Albums &amp; Buy</a><a href="../blog/">Blog</a><a href="../djs/">For DJs</a><a href="../#book">Book a DJ</a></nav>
       </footer>
     </div>
-    <script src="../hark.js"></script>
-    <script>
-      document.addEventListener("DOMContentLoaded", function () { document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) { n.insertAdjacentHTML("afterbegin", '<a href="../">Home</a>'); }); });
-    </script>
+    <script src="../site.js"></script>
   </body>
 </html>

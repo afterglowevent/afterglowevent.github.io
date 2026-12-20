@@ -3,108 +3,236 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Afterglow Events: DJ and Emcee Service, Original EDM and Psytrance</title>
-    <meta name="description" content="Afterglow Events: a DJ and emcee service from Granby, Massachusetts, for weddings, parties, receptions, dances and festivals, and the publisher of Adam Sweet's original EDM and psytrance under the Cybernetic Fusion and Verve brands." />
+    <title>Afterglow Events: Cybernetic Fusion Albums by Adam Sweet, Original EDM and Psytrance</title>
+    <meta name="description" content="Original electronic music by Adam Sweet. Two Cybernetic Fusion albums, Fusion &amp; Experimental Vol. 1 and Vol. 2: electric violin, Indian classical melodies, Celtic tunes and big beats. $12 an album, $4 a song, only at Sweet Music Studio." />
+    <meta property="og:title" content="Afterglow Events: Cybernetic Fusion Albums by Adam Sweet, Original EDM and Psytrance" />
+    <meta property="og:description" content="Original electronic music by Adam Sweet. Two Cybernetic Fusion albums, Fusion &amp; Experimental Vol. 1 and Vol. 2: electric violin, Indian classical melodies, Celtic tunes and big beats. $12 an album, $4 a song, only at Sweet Music Studio." />
+    <meta property="og:url" content="https://afterglowevent.github.io/" />
+    <meta property="og:image" content="https://afterglowevent.github.io/images/afterglow-hero.jpg" />
+    <link rel="alternate" type="application/rss+xml" title="Afterglow Events blog" href="https://afterglowevent.github.io/blog/feed.xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
-    />
-    <link rel="stylesheet" href="hark.css" />
-    <link rel="stylesheet" href="hark-hero.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" />
+    <link rel="stylesheet" href="site.css" />
+    <link rel="stylesheet" href="site-hero.css" />
     <style>
-      .x-videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px 16px; }
-      .x-video { margin: 0; }
-      .x-video a { display: block; color: inherit; text-decoration: none; border-radius: var(--r-m); }
-      .x-video__frame { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-m); overflow: hidden; background: var(--fill-tertiary); }
-      .x-video__frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.34); transition: transform var(--dur-quick) var(--ease-out); }
-      .x-video a:hover .x-video__frame img { transform: scale(1.38); }
-      .x-video__play { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: var(--r-pill); background: var(--mat-regular); backdrop-filter: var(--hark-blur); -webkit-backdrop-filter: var(--hark-blur); box-shadow: var(--hark-shadow); display: grid; place-items: center; color: var(--text-primary); }
-      .x-video__play svg { width: 20px; height: 20px; margin-left: 3px; fill: currentColor; }
-      .x-video__title { font: var(--type-label); color: var(--text-primary); padding: 10px 4px 0; margin: 0; }
-      .x-video__src { display: block; font: var(--type-small); color: var(--text-secondary); padding: 2px 4px 0; }
-      .x-tile figcaption { font: var(--type-small); color: var(--text-secondary); padding: 10px 4px 0; }
+      .x-gap { margin-top: 20px; }
+      .x-sub { font: var(--type-heading); color: var(--text-primary); margin: 40px 0 16px; }
+      .x-foot-logo { display: inline-block; width: 64px; height: 64px; vertical-align: middle; margin-right: 8px; }
+      .x-prose { max-width: 68ch; display: grid; gap: 14px; font-size: var(--size-prose); }
+      .x-prose p, .x-prose ul, .x-prose ol { margin: 0; }
+      .x-prose ol, .x-prose ul { padding-left: 1.4em; display: grid; gap: 8px; }
+      .x-box { max-width: 68ch; display: grid; gap: 12px; padding: 20px; border-radius: var(--r-l); background: var(--fill-tertiary); }
+      .x-box h2, .x-box h3 { font: var(--type-heading); margin: 0; }
+      .x-box p { margin: 0; }
+      .x-back { display: inline-block; margin: 8px 0 0; }
       .x-tracks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; }
       .x-track { margin: 0; border-radius: var(--r-l); overflow: hidden; background: var(--fill-tertiary); display: flex; flex-direction: column; }
       .x-track img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
-      .x-track__body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+      .x-track__body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
       .x-track h3 { font: var(--type-label); margin: 0; }
+      .x-track p { margin: 0; }
       .x-track .links { margin-top: auto; }
-      .x-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 16px; }
+      .x-albums { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 20px; }
+      .x-album { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 18px; padding: 18px; border-radius: var(--r-l); background: var(--fill-tertiary); scroll-margin-top: 80px; }
+      .x-album__cover { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--r-m); }
+      .x-album__body { display: flex; flex-direction: column; gap: 10px; }
+      .x-album__body h3 { font: var(--type-heading); margin: 0; }
+      .x-album__body p { margin: 0; }
+      .x-album__meta { font: var(--type-small); color: var(--text-secondary); }
+      .x-album__tracks summary { cursor: pointer; font: var(--type-label); color: var(--text-secondary); }
+      .x-album__tracks ol { margin: 8px 0 0; padding-left: 1.4em; font: var(--type-small); columns: 2; column-gap: 24px; }
+      @media (max-width: 599px) { .x-album { grid-template-columns: 1fr; } .x-album__cover { max-width: 240px; } .x-album__tracks ol { columns: 1; } }
+      .x-hero-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+      .x-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr)); gap: 12px; }
       .x-tile { margin: 0; }
       .x-tile img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r-m); background: var(--fill-tertiary); }
+      .x-tile figcaption { font: var(--type-small); color: var(--text-secondary); padding: 8px 4px 0; }
       .x-cite { font: var(--type-small); color: var(--text-secondary); margin: 0; }
-      .x-gap { margin-top: 20px; }
-      .x-sub { font: var(--type-heading); color: var(--text-primary); margin: 40px 0 16px; }
-      .hero__copy .x-hero-logo { display: block; width: 160px; height: auto; aspect-ratio: 1 / 1; margin: 0 0 16px; filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.35)); }
-      .x-foot-logo { display: inline-block; width: 64px; height: 64px; vertical-align: middle; margin-right: 8px; }
-      @media (max-width: 599px) { .hero__copy .x-hero-logo { width: 110px; margin-bottom: 12px; } }
+      .x-quiet .x-sub { font: var(--type-label); font-size: var(--size-body); margin: 32px 0 12px; }
+      .x-quiet .x-sub--s { margin: 24px 0 10px; }
+      .x-quiet .cards h3 { font: var(--type-label); }
       .x-hero .hero__img { object-position: 50% 30%; }
-      .x-hero .hero__copy { grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; align-items: center; }
-      .x-hero .hero__copy > * { grid-column: 1 / -1; }
-      .x-hero .hero__eyebrow { grid-row: 1; }
-      .x-hero .hero__copy .x-hero-logo { grid-row: 2; grid-column: 1; width: 96px; margin: 0; }
-      .x-hero .hero__copy h1 { grid-row: 2; grid-column: 1 / -1; }
-      @media (min-width: 900px) { .x-hero { min-height: clamp(620px, 76vh, 720px); } }
-      @media (max-width: 899px) {
-        .x-hero .hero__img { height: auto; aspect-ratio: 4 / 3; bottom: auto; object-position: 50% 35%; -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent); mask-image: linear-gradient(to bottom, #000 70%, transparent); }
-        .x-hero .hero__copy { padding-top: 42%; }
-        .x-hero .hero__copy .x-hero-logo { width: 72px; margin: 0; }
-      }
-      @media (max-width: 599px) { .x-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
-      /* Afterglow: the hero photo is a wide 3:1 banner, so show it whole across the top of the hero and set the copy beneath it */
       .x-hero { min-height: 0 !important; }
       .x-hero .hero__img { height: auto !important; aspect-ratio: 1640 / 624; bottom: auto !important; object-position: 50% 50% !important; -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent); mask-image: linear-gradient(to bottom, #000 72%, transparent); }
       .x-hero .hero__copy { padding-top: calc(38.05% - 40px) !important; }
       @media (max-width: 599px) { .x-hero .hero__copy { padding-top: calc(38.05% - 8px) !important; } }
-          .x-brand { font: var(--type-heading); color: var(--text-primary); margin: 32px 0 6px; }
-      .x-brand + .x-cite { margin-bottom: 16px; }
-      .x-embed { margin-top: 8px; }
-      .x-embed:empty { display: none; }
     </style>
-  <link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-</head>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  </head>
   <body>
     <div class="page" id="top">
-      <header class="nav glass" data-auto></header>
+      <header class="nav glass"><nav class="seg" aria-label="Site"><a href="songs/">Songs</a><a href="#albums">Albums &amp; Buy</a><a href="blog/">Blog</a><a href="djs/">For DJs</a><a href="#book">Book a DJ</a></nav><button class="theme-btn" id="theme-btn" type="button" aria-label="Switch to dark theme"></button></header>
       <main class="main">
         <section class="hero x-hero">
-          <!-- Hero: images/afterglow-hero.jpg, the 1640 x 624 Facebook cover -->
           <img class="hero__img" src="images/afterglow-hero.jpg" alt="Afterglow Events logo over a dark stage with a purple laser and warm lights" />
           <div class="hero__copy">
-            <p class="hero__eyebrow">DJ and emcee for your event</p>
-            <h1>Afterglow Events</h1>
-            <p class="hero__sub">A DJ who keeps the floor full and an emcee who keeps the night on track, plus original EDM and psytrance you won't hear anywhere else.</p>
-            <p class="hero__meta">A DJ and emcee service from Granby, MA, with original music by Adam Sweet under the Cybernetic Fusion and Verve brands</p>
+            <p class="hero__eyebrow">New albums from Adam Sweet</p>
+            <h1>Cybernetic Fusion</h1>
+            <p class="hero__sub">Electric violin meets big beats. Two albums of original electronic music by Adam Sweet: Indian classical melodies, Celtic tunes over African rhythms, neon textures and dance-floor drive.</p>
+            <p class="hero__meta">Fusion &amp; Experimental, Vol. 1 and Vol. 2 · 13 songs each · $12 an album, $4 a song · sold only at Sweet Music Studio</p>
+            <div class="x-hero-links">
+              <a class="btn" href="#albums">Listen &amp; buy the albums</a>
+              <a class="btn" href="songs/">Hear every song</a>
+            </div>
           </div>
         </section>
-        <aside class="callout" aria-label="Check your date">
-          <p class="callout__head">Check your date</p>
-          <p class="callout__lead"><strong>Is your day free?</strong> Email us your date and venue.</p>
-          <a class="btn" href="mailto:afterglow@mm.st?subject=Booking%20inquiry">Email us</a>
-        </aside>
 
-        <section class="section" id="about" data-nav="About">
+        <section class="section" id="albums">
           <div class="head">
-            <p class="head__eyebrow">About Afterglow Events</p>
-            <h2>We're not here to put on a show; we're here to serve the occasion.</h2>
+            <p class="head__eyebrow">Albums &amp; Buy</p>
+            <h2>Two Cybernetic Fusion albums, $12 each.</h2>
+            <p class="head__sub">Cybernetic Fusion is Adam Sweet's lab: old melodies played on violin in fiddle styles and Indian classical modes, set inside new electronic sound. Press play for a preview, then buy the full album at Sweet Music Studio.</p>
           </div>
-          <div class="prose">
-            <p>Afterglow Events is a DJ and emcee service from Granby, Massachusetts. On the decks, we read the room and play the music that suits it, from dinner background to a packed dance floor. On the mic, we keep the event moving: introductions, announcements, toasts, the first dance, the cake, the last song, all on time and without fuss.</p>
-            <p>Afterglow Events is also the publisher of original electronic music by Adam Sweet, released under two brands. Cybernetic Fusion carries his EDM work, and Verve carries his psytrance. Adam writes, produces and records the tracks himself.</p>
+          <div class="x-albums">
+            <article class="x-album" id="vol-1">
+              <a href="https://sweetmusicstudio.com/albums#album-fusion-1" target="_blank" rel="noopener"><img class="x-album__cover" src="https://sweetmusicstudio.com/albums/covers/fusion-1.jpg" alt="Album cover for Fusion &amp; Experimental, Vol. 1" loading="lazy" width="300" height="300" /></a>
+              <div class="x-album__body">
+                <p class="x-album__meta">Cybernetic Fusion · 13 songs · digital album · $12</p>
+                <h3>Fusion &amp; Experimental, Vol. 1</h3>
+                <p>Electric violin, Indian classical melodies, neon textures and big beats. What happens when old music meets new machines.</p>
+                <p class="x-album__meta">Preview: Neon Bandish</p>
+                <audio controls preload="none" src="audio/neon-bandish.mp3" style="width:100%"></audio>
+                <div class="links"><a class="btn" href="https://sweetmusicstudio.com/albums#album-fusion-1" target="_blank" rel="noopener">Listen &amp; buy the album, $12</a></div>
+                <details class="x-album__tracks"><summary>13 tracks</summary><ol><li>Optimus</li><li>Neon Fiddle</li><li>Neon Veins</li><li>Quantum Block</li><li>Electric Shadows</li><li>Neon Lotus Bloom</li><li>Neon Raga</li><li>Neon Lotus</li><li>The Purpose of Consciousness</li><li>Neon Bandish</li><li>Universal Consciousness</li><li>Memory From Tomorrow</li><li>Shut It Down, UMass</li></ol></details>
+              </div>
+            </article>
+            <article class="x-album" id="vol-2">
+              <a href="https://sweetmusicstudio.com/albums#album-fusion-2" target="_blank" rel="noopener"><img class="x-album__cover" src="https://sweetmusicstudio.com/albums/covers/fusion-2.jpg" alt="Album cover for Fusion &amp; Experimental, Vol. 2" loading="lazy" width="300" height="300" /></a>
+              <div class="x-album__body">
+                <p class="x-album__meta">Cybernetic Fusion · 13 songs · digital album · $12</p>
+                <h3>Fusion &amp; Experimental, Vol. 2</h3>
+                <p>Celtic tunes over African rhythms, raga meets reel, a mythic loom, standing stones at the equinox and a couple of robot dances just for fun.</p>
+                <p class="x-album__meta">Preview: Cybercelt Fusion</p>
+                <audio controls preload="none" src="audio/cybercelt-fusion.mp3" style="width:100%"></audio>
+                <div class="links"><a class="btn" href="https://sweetmusicstudio.com/albums#album-fusion-2" target="_blank" rel="noopener">Listen &amp; buy the album, $12</a></div>
+                <details class="x-album__tracks"><summary>13 tracks</summary><ol><li>UMass Sunwheel</li><li>Ancestral Echo</li><li>Robot Dance</li><li>Do the Robot</li><li>Cyber Fiddle</li><li>Cybercelt Fusion</li><li>Celtindian Fusion</li><li>CyberRāga Fusion</li><li>The Weaver&#x27;s Loom</li><li>月光舞 (Moonlight Dance)</li><li>Echo of When</li><li>Living Pulse</li><li>Lab-grown Brains</li></ol></details>
+              </div>
+            </article>
+          </div>
+          <p class="fineprint x-gap">Albums and songs are sold only at Sweet Music Studio: $12 an album, $4 a single song, MP3 files sent by email.</p>
+        </section>
+
+        <section class="section" id="listen">
+          <div class="head">
+            <p class="head__eyebrow">Start here</p>
+            <h2>Six tracks to start with.</h2>
+            <p class="head__sub">90-second previews from the two albums. Every track is also sold on its own for $4.</p>
+          </div>
+          <div class="x-tracks">
+            <article class="x-track">
+              <img src="images/neon-raga.jpg" alt="Neon Raga artwork" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Neon Raga</h3>
+                <p class="x-album__meta">Fusion &amp; Experimental, Vol. 1</p>
+                <audio controls preload="none" src="audio/neon-raga.mp3" style="width:100%"></audio>
+                <div class="links"><a class="btn" href="songs/#neon-raga">Listen</a><a class="btn" href="https://sweetmusicstudio.com/albums#album-fusion-1" target="_blank" rel="noopener">Buy</a></div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="images/neon-bandish.jpg" alt="Neon Bandish artwork" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Neon Bandish</h3>
+                <p class="x-album__meta">Fusion &amp; Experimental, Vol. 1</p>
+                <audio controls preload="none" src="audio/neon-bandish.mp3" style="width:100%"></audio>
+                <div class="links"><a class="btn" href="songs/#neon-bandish">Listen</a><a class="btn" href="https://sweetmusicstudio.com/albums#album-fusion-1" target="_blank" rel="noopener">Buy</a></div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="images/electric-shadows.jpg" alt="Electric Shadows artwork" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Electric Shadows</h3>
+                <p class="x-album__meta">Fusion &amp; Experimental, Vol. 1</p>
+                <audio controls preload="none" src="audio/electric-shadows.mp3" style="width:100%"></audio>
+                <div class="links"><a class="btn" href="songs/#electric-shadows">Listen</a><a class="btn" href="https://sweetmusicstudio.com/albums#album-fusion-1" target="_blank" rel="noopener">Buy</a></div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="images/cybercelt-fusion.jpg" alt="Cybercelt Fusion artwork" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Cybercelt Fusion</h3>
+                <p class="x-album__meta">Fusion &amp; Experimental, Vol. 2</p>
+                <audio controls preload="none" src="audio/cybercelt-fusion.mp3" style="width:100%"></audio>
+                <div class="links"><a class="btn" href="songs/#cybercelt-fusion">Listen</a><a class="btn" href="https://sweetmusicstudio.com/albums#album-fusion-2" target="_blank" rel="noopener">Buy</a></div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="images/celtindian-fusion.jpg" alt="Celtindian Fusion artwork" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Celtindian Fusion</h3>
+                <p class="x-album__meta">Fusion &amp; Experimental, Vol. 2</p>
+                <audio controls preload="none" src="audio/celtindian-fusion.mp3" style="width:100%"></audio>
+                <div class="links"><a class="btn" href="songs/#celtindian-fusion">Listen</a><a class="btn" href="https://sweetmusicstudio.com/albums#album-fusion-2" target="_blank" rel="noopener">Buy</a></div>
+              </div>
+            </article>
+            <article class="x-track">
+              <img src="images/cyber-fiddle.jpg" alt="Cyber Fiddle artwork" loading="lazy" />
+              <div class="x-track__body">
+                <h3>Cyber Fiddle</h3>
+                <p class="x-album__meta">Fusion &amp; Experimental, Vol. 2</p>
+                <audio controls preload="none" src="audio/cyber-fiddle.mp3" style="width:100%"></audio>
+                <div class="links"><a class="btn" href="songs/#cyber-fiddle">Listen</a><a class="btn" href="https://sweetmusicstudio.com/albums#album-fusion-2" target="_blank" rel="noopener">Buy</a></div>
+              </div>
+            </article>
+          </div>
+          <div class="links x-gap">
+            <a class="btn" href="songs/">All 157 Afterglow Events songs</a>
+            <a class="btn" href="https://sweetmusicstudio.com/catalog" target="_blank" rel="noopener">Buy single songs, $4</a>
+            <a class="btn" href="https://sweetmusicstudio.com/albums" target="_blank" rel="noopener">All albums at Sweet Music Studio</a>
+          </div>
+        </section>
+
+        <section class="section" id="music">
+          <div class="head">
+            <p class="head__eyebrow">About the music</p>
+            <h2>Old music, new machines.</h2>
+          </div>
+          <div class="x-prose">
+            <p>Afterglow Events publishes original electronic music by Adam Sweet under two brands. Cybernetic Fusion carries his EDM and fusion work; Verve carries his psytrance. Adam Sweet writes, produces and records the tracks himself, on electric violin, the ARP 2500 and Moog, and a stack of rhythm machines.</p>
+            <p>The 157 songs on the <a class="link" href="songs/">songs page</a> are all his, newest first, and every one can be played right on the page.</p>
+          </div>
+        </section>
+
+        <section class="section" id="more">
+          <div class="head">
+            <p class="head__eyebrow">More from Afterglow</p>
+            <h2>Blog, and a hand for other DJs.</h2>
+          </div>
+          <div class="cards">
+            <div>
+              <h3>Blog</h3>
+              <p>Notes on the songs, the albums and how they were made. First posts coming soon.</p>
+              <p><a class="link" href="blog/">Read the blog</a> · <a class="link" href="blog/feed.xml">RSS</a></p>
+            </div>
+            <div>
+              <h3>DJ? Get the gigs we can't take</h3>
+              <p>We pass along electronic, EDM, psytrance and wedding DJ requests we can't take. $10 a year, no commission.</p>
+              <p><a class="link" href="djs/">Register as a DJ</a></p>
+            </div>
+            <div>
+              <h3>In a band?</h3>
+              <p>List on SMS Booking, a live music directory venues browse for free. $10 a year, no commission.</p>
+              <p><a class="link" href="https://sweetmusicstudio.com/booking-join.html" target="_blank" rel="noopener">List your band</a></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section x-quiet" id="book">
+          <div class="head">
+            <p class="head__eyebrow">Book a DJ</p>
+            <h2>Need a DJ and emcee? We still take bookings.</h2>
+            <p class="head__sub">Weddings, parties, dances and festivals, from Granby, MA. $150 an hour. Email <a class="link" href="mailto:afterglow@mm.st?subject=Booking%20inquiry">afterglow@mm.st</a> with your date and venue.</p>
+          </div>
+          <div class="x-prose">
+            <p>Afterglow Events is also a DJ and emcee service from Granby, Massachusetts, for weddings, parties, receptions, dances and festivals. On the decks, we read the room and play the music that suits it, from dinner background to a packed dance floor. On the mic, we keep the event moving: introductions, announcements, toasts, the first dance, the cake, the last song, all on time and without fuss.</p>
             <p>One booking covers both roles, so you have one contact, one plan and one person responsible for the sound and the schedule of your event.</p>
           </div>
-        </section>
 
-        <section class="section" id="dj" data-nav="Your DJ">
-          <div class="head">
-            <p class="head__eyebrow">Your DJ</p>
-            <h2>Meet Brian Bender.</h2>
-          </div>
-          <div class="prose">
+          <h3 class="x-sub" id="dj">Your DJ: Brian Bender</h3>
+
+          <div class="x-prose">
             <p>Brian Bender is the DJ and emcee you'll see at most Afterglow Events gigs. He's a working musician as well as a DJ: a jazz pianist, trombonist and music teacher who has played weddings, private parties, corporate events and festivals across New England.</p>
             <p>Brian keeps the floor full without being loud or overbearing. He builds the playlist around your must-plays, takes requests on the fly, checks in with you before anything off-script, and handles introductions and announcements calmly and on time. Want something special for cocktail hour? He can play live jazz piano before switching over to the dance set.</p>
           </div>
@@ -112,13 +240,9 @@
             <figure class="x-tile"><img src="images/brian-dj.jpg" alt="Brian Bender at the DJ table at a wedding" loading="lazy" /><figcaption>Photo: Elizabeth Solaka</figcaption></figure>
             <figure class="x-tile"><img src="images/brian-piano.jpg" alt="Brian Bender playing jazz piano at cocktail hour" loading="lazy" style="aspect-ratio: 3 / 4; object-position: 50% 20%;" /><figcaption>Photo: Elizabeth Solaka</figcaption></figure>
           </div>
-        </section>
+        
+          <h3 class="x-sub" id="day">For your event</h3>
 
-        <section class="section" id="day" data-nav="Your event">
-          <div class="head">
-            <p class="head__eyebrow">For your event</p>
-            <h2>Music and a voice for weddings, parties, dances and festivals.</h2>
-          </div>
           <div class="cards">
             <div>
               <h3>Weddings and receptions</h3>
@@ -134,76 +258,9 @@
             </div>
           </div>
           <p class="fineprint x-gap">Want something different on the floor? We can work original EDM and psytrance from Cybernetic Fusion and Verve into your set. Tell us what you're planning and we'll shape the music around it.</p>
-        </section>
+        
+          <h3 class="x-sub" id="photos">On the dance floor</h3>
 
-        <section class="section" id="listen" data-nav="Listen">
-          <div class="head">
-            <p class="head__eyebrow">Listen</p>
-            <h2>Afterglow Events Songs.</h2>
-            <p class="head__sub">157 original EDM, psytrance and electronic tracks by Adam Sweet. A few to start with:</p>
-          </div>
-          <div class="x-tracks">
-            <article class="x-track">
-              <img src="https://sweetmusicstudio.com/catalog/art/gravitational-engine.jpg" alt="Gravitational Engine artwork" loading="lazy" />
-              <div class="x-track__body">
-                <h3>Gravitational Engine</h3>
-                <audio controls preload="none" src="https://sweetmusicstudio.com/catalog/audio/gravitational-engine.mp3" style="width:100%"></audio>
-                <div class="links"><a class="btn" href="https://sweetmusicstudio.com/catalog#gravitational-engine" target="_blank" rel="noopener">Listen &amp; buy</a></div>
-              </div>
-            </article>
-            <article class="x-track">
-              <img src="https://sweetmusicstudio.com/catalog/art/entangled.jpg" alt="Entangled artwork" loading="lazy" />
-              <div class="x-track__body">
-                <h3>Entangled</h3>
-                <audio controls preload="none" src="https://sweetmusicstudio.com/catalog/audio/entangled.mp3" style="width:100%"></audio>
-                <div class="links"><a class="btn" href="https://sweetmusicstudio.com/catalog#entangled" target="_blank" rel="noopener">Listen &amp; buy</a></div>
-              </div>
-            </article>
-            <article class="x-track">
-              <img src="https://sweetmusicstudio.com/catalog/art/primeval-trance.jpg" alt="Primeval Trance artwork" loading="lazy" />
-              <div class="x-track__body">
-                <h3>Primeval Trance</h3>
-                <audio controls preload="none" src="https://sweetmusicstudio.com/catalog/audio/primeval-trance.mp3" style="width:100%"></audio>
-                <div class="links"><a class="btn" href="https://sweetmusicstudio.com/catalog#primeval-trance" target="_blank" rel="noopener">Listen &amp; buy</a></div>
-              </div>
-            </article>
-            <article class="x-track">
-              <img src="https://sweetmusicstudio.com/catalog/art/river-under-thought.jpg" alt="River Under Thought artwork" loading="lazy" />
-              <div class="x-track__body">
-                <h3>River Under Thought</h3>
-                <audio controls preload="none" src="https://sweetmusicstudio.com/catalog/audio/river-under-thought.mp3" style="width:100%"></audio>
-                <div class="links"><a class="btn" href="https://sweetmusicstudio.com/catalog#river-under-thought" target="_blank" rel="noopener">Listen &amp; buy</a></div>
-              </div>
-            </article>
-            <article class="x-track">
-              <img src="https://sweetmusicstudio.com/catalog/art/conscious-cell.jpg" alt="Conscious Cell artwork" loading="lazy" />
-              <div class="x-track__body">
-                <h3>Conscious Cell</h3>
-                <audio controls preload="none" src="https://sweetmusicstudio.com/catalog/audio/conscious-cell.mp3" style="width:100%"></audio>
-                <div class="links"><a class="btn" href="https://sweetmusicstudio.com/catalog#conscious-cell" target="_blank" rel="noopener">Listen &amp; buy</a></div>
-              </div>
-            </article>
-            <article class="x-track">
-              <img src="https://sweetmusicstudio.com/catalog/art/ancestral-circuitry.jpg" alt="Ancestral Circuitry artwork" loading="lazy" />
-              <div class="x-track__body">
-                <h3>Ancestral Circuitry</h3>
-                <audio controls preload="none" src="https://sweetmusicstudio.com/catalog/audio/ancestral-circuitry.mp3" style="width:100%"></audio>
-                <div class="links"><a class="btn" href="https://sweetmusicstudio.com/catalog#ancestral-circuitry" target="_blank" rel="noopener">Listen &amp; buy</a></div>
-              </div>
-            </article>
-          </div>
-          <div class="links x-gap">
-            <a class="btn" href="songs/">All 157 Afterglow Events songs</a>
-            <a class="btn" href="https://sweetmusicstudio.com/catalog" target="_blank" rel="noopener">Buy songs at Sweet Music Studio</a>
-            <a class="btn" href="https://sweetmusicstudio.com/albums" target="_blank" rel="noopener">Albums</a>
-          </div>
-        </section>
-
-        <section class="section" id="photos" data-nav="Photos">
-          <div class="head">
-            <p class="head__eyebrow">Photos</p>
-            <h2>On the dance floor.</h2>
-          </div>
           <!-- Gallery photos live in images/photo-*.jpg (landscape 4:3 works best). -->
           <div class="x-gallery">
             <figure class="x-tile"><img src="images/photo-wedding-dance.jpg" alt="Bride and guests dancing under a wedding tent" loading="lazy" /></figure>
@@ -211,14 +268,10 @@
             <figure class="x-tile"><img src="images/photo-dance-night.jpg" alt="A full dance floor with the DJ setup in the corner" loading="lazy" /></figure>
             <figure class="x-tile"><img src="images/photo-floor-lights.jpg" alt="Dance floor lit with blue and pink lights before the party" loading="lazy" /></figure>
           </div>
-        </section>
+        
+          <h3 class="x-sub" id="rates">Rates and booking: $150 per hour</h3>
+          <p class="fineprint">One DJ and emcee for your whole event. One hour minimum.</p>
 
-        <section class="section" id="rates" data-nav="Rates">
-          <div class="head">
-            <p class="head__eyebrow">Rates and booking</p>
-            <h2>Simple pricing: $150 per hour.</h2>
-            <p class="head__sub">One DJ and emcee for your whole event. One hour minimum.</p>
-          </div>
           <div class="pair">
             <div class="table-wrap">
               <table>
@@ -253,7 +306,7 @@
             </div>
           </div>
 
-          <h3 class="x-sub">How much notice we need</h3>
+          <h4 class="x-sub x-sub--s">How much notice we need</h4>
           <div class="cards">
             <div>
               <h3>3 months or more</h3>
@@ -269,7 +322,7 @@
             </div>
           </div>
 
-          <h3 class="x-sub">Booking terms</h3>
+          <h4 class="x-sub x-sub--s">Booking terms</h4>
           <div class="cards">
             <div>
               <h3>50% deposit</h3>
@@ -288,32 +341,20 @@
           <div class="links x-gap">
             <a class="btn" href="mailto:afterglow@mm.st?subject=Booking%20inquiry">Email us your date and venue</a>
           </div>
-        </section>
-
-        <section class="section" id="contact" data-nav="Contact">
-          <div class="head">
-            <p class="head__eyebrow">Check your date</p>
-            <h2>Tell us your date, venue and what you have in mind, and we'll get back to you.</h2>
-            <p class="head__sub">Based in Granby, MA, serving Western Massachusetts and beyond.</p>
-          </div>
-          <aside class="callout" aria-label="Get in touch">
-            <p class="callout__head">Get in touch</p>
-            <p class="callout__lead">Email us at <strong>afterglow@mm.st</strong>.</p>
-            <a class="btn" href="mailto:afterglow@mm.st?subject=Booking%20inquiry">Email afterglow@mm.st</a>
-          </aside>
+        
         </section>
       </main>
       <footer class="foot">
         <p class="x-foot-brand">
           <img class="x-foot-logo" src="images/afterglow-logo-128.png" alt="" width="64" height="64" loading="lazy" />
           Afterglow Events · Granby, MA ·
-          <a class="link" href="songs/">Songs</a> ·
+          <a class="link" href="songs/">Songs</a> · <a class="link" href="#albums">Albums</a> · <a class="link" href="blog/">Blog</a> · <a class="link" href="djs/">For DJs</a> · <a class="link" href="#book">Book a DJ</a> ·
+          <a class="link" href="https://sweetmusicstudio.com" target="_blank" rel="noopener">Sweet Music Studio</a> ·
           <a class="link" href="https://mandoworks.com/forum" target="_blank" rel="noopener">Forum</a> · <a class="link" href="https://bsky.app/profile/afterglowevents.bsky.social" target="_blank" rel="noopener">Bluesky</a> · <a class="link" href="https://mastodon.social/@afterglowevents" target="_blank" rel="me noopener">Mastodon</a> ·
           <a class="link" href="mailto:afterglow@mm.st">afterglow@mm.st</a>
         </p>
-        <nav aria-label="Back to sections" data-auto></nav>
       </footer>
     </div>
-    <script src="hark.js"></script>
+    <script src="site.js"></script>
   </body>
 </html>
