@@ -35,7 +35,8 @@
       .x-track .links { margin-top: auto; }
       .x-albums { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 20px; }
       .x-album { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 18px; padding: 18px; border-radius: var(--r-l); background: var(--fill-tertiary); scroll-margin-top: 80px; }
-      .x-album__cover { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--r-m); }
+      .x-album > a { align-self: start; }
+      .x-album__cover { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--r-m); }
       .x-album__body { display: flex; flex-direction: column; gap: 10px; }
       .x-album__body h3 { font: var(--type-heading); margin: 0; }
       .x-album__body p { margin: 0; }
