@@ -6,6 +6,27 @@
     <atom:link href="https://afterglowevent.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Notes on Adam Sweet's Cybernetic Fusion albums and original electronic music from Afterglow Events.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:17:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:37:13 +0000</lastBuildDate>
+    <item>
+      <title>Google Willow: a song written by listening</title>
+      <link>https://afterglowevent.github.io/blog/google-willow/</link>
+      <guid isPermaLink="true">https://afterglowevent.github.io/blog/google-willow/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 +0000</pubDate>
+      <description>Adam Sweet&#x27;s Cybernetic Fusion piece about Google&#x27;s Willow quantum chip, with the full lyrics. $4 at Sweet Music Studio.</description>
+    </item>
+    <item>
+      <title>30,000 Robots: human hands, heavy loads</title>
+      <link>https://afterglowevent.github.io/blog/30000-robots/</link>
+      <guid isPermaLink="true">https://afterglowevent.github.io/blog/30000-robots/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:59:00 +0000</pubDate>
+      <description>Adam Sweet&#x27;s first Cybernetic Fusion track of the year, about robots built to carry the load beside people, with the full lyrics. $4 at Sweet Music Studio.</description>
+    </item>
+    <item>
+      <title>Fusion &amp; Experimental, Vol. 1: old music, new machines</title>
+      <link>https://afterglowevent.github.io/blog/fusion-experimental-vol-1/</link>
+      <guid isPermaLink="true">https://afterglowevent.github.io/blog/fusion-experimental-vol-1/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:00 +0000</pubDate>
+      <description>Thirteen Cybernetic Fusion tracks by Adam Sweet: electric violin, Indian classical melodies, neon textures and big beats. $12 at Sweet Music Studio.</description>
+    </item>
   </channel>
 </rss>
